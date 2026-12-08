@@ -1,4 +1,4 @@
-https://ai-govermenet-scheme-assistant-hpfoq3mxany9ptit5htnmz.streamlit.app/
+
 # Government Scheme Chatbot
 
 An AI-powered RAG (Retrieval-Augmented Generation) chatbot that answers questions about Indian government schemes using only verified official sources.
